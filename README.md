@@ -49,4 +49,5 @@ Full technical proposal, definitive approach, and project report are in `/docs`.
 
 ## Status
 
-🚧 In progress — study area confirmed (Chimanimani), pipeline design finalised, data acquisition phase next.
+Project complete -Writeup on the reports file. 
+
